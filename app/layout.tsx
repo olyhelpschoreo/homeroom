@@ -10,7 +10,7 @@ const geistSans = Geist({
 export const metadata: Metadata = {
   title: "Homeroom — Homework Tracker",
   description: "A simple, fast tracker for your homework and assignments.",
-  manifest: "/manifest.webmanifest",
+  manifest: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/manifest.webmanifest`,
   appleWebApp: {
     capable: true,
     title: "Homeroom",
